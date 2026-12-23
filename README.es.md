@@ -1,10 +1,10 @@
 # Conversa sem Armadilha
 
-[![Conversa sem Armadilha](guia/assets/banner-es.jpg)](https://inematds.github.io/conversa-sem-armadilha/guia/es/)
+[![Conversa sem Armadilha](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-conversa-sem-armadilha/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[Guía de uso](https://inematds.github.io/conversa-sem-armadilha/guia/es/) · [Construir desde cero (playbook)](PLAYBOOK.es.md) · [Licencia MIT](LICENSE)
+[Guía de uso](https://linnoff88-dev.github.io/arckhe-conversa-sem-armadilha/guia/es/) · [Construir desde cero (playbook)](PLAYBOOK.es.md) · [Licencia MIT](LICENSE)
 
 🎬 Vídeo (2 min 22 s, en portugués): [¿Tu chat de IA solo te da la razón? Pídele su objeción más sólida](https://www.youtube.com/watch?v=F2FaAmOoDpM)
 
@@ -14,7 +14,7 @@ Quieres saber si la respuesta aportó una razón que aún no conocías. Este kit
 
 ## Tres perspectivas
 
-- **Hoja de ruta:** el recorrido de revisión y contraste de argumentos en la [guía](https://inematds.github.io/conversa-sem-armadilha/guia/es/).
+- **Hoja de ruta:** el recorrido de revisión y contraste de argumentos en la [guía](https://linnoff88-dev.github.io/arckhe-conversa-sem-armadilha/guia/es/).
 - **Playbook:** el [manual](PLAYBOOK.es.md) te guía para armar el kit y ejecutar los ejemplos en una carpeta vacía.
 - **Kit:** el verificador, tres conversaciones ficticias, la instrucción, cinco preguntas y las pruebas de este repositorio.
 
@@ -23,7 +23,7 @@ Quieres saber si la respuesta aportó una razón que aún no conocías. Este kit
 En una computadora con Git y Python 3.9 o una versión posterior:
 
 ```bash
-git clone https://github.com/inematds/conversa-sem-armadilha.git
+git clone https://github.com/linnoff88-dev/arckhe-conversa-sem-armadilha.git
 cd conversa-sem-armadilha
 python3 -B -m unittest -v
 python3 -B conferir.py exemplos/turnos.txt

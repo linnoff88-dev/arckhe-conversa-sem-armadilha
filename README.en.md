@@ -1,10 +1,10 @@
 # Conversa sem Armadilha
 
-[![Conversa sem Armadilha](guia/assets/banner-en.jpg)](https://inematds.github.io/conversa-sem-armadilha/guia/en/)
+[![Conversa sem Armadilha](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-conversa-sem-armadilha/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[User guide](https://inematds.github.io/conversa-sem-armadilha/guia/en/) · [Build from scratch (playbook)](PLAYBOOK.en.md) · [MIT License](LICENSE)
+[User guide](https://linnoff88-dev.github.io/arckhe-conversa-sem-armadilha/guia/en/) · [Build from scratch (playbook)](PLAYBOOK.en.md) · [MIT License](LICENSE)
 
 🎬 Video (2 min 22 s, in Portuguese): [Does your AI chat just agree with you? Ask for its strongest objection](https://www.youtube.com/watch?v=F2FaAmOoDpM)
 
@@ -14,7 +14,7 @@ You want to see whether the answer gave you a reason you hadn’t considered bef
 
 ## Three views
 
-- **Roadmap** — follow the steps for reviewing a conversation and asking for a counterargument in the [guide](https://inematds.github.io/conversa-sem-armadilha/guia/en/).
+- **Roadmap** — follow the steps for reviewing a conversation and asking for a counterargument in the [guide](https://linnoff88-dev.github.io/arckhe-conversa-sem-armadilha/guia/en/).
 - **Playbook** — use the [manual](PLAYBOOK.en.md) to build the kit and run the examples in an empty folder.
 - **Kit** — the checker, three fictional conversations, the prompt, five questions, and the tests in this repository.
 
@@ -23,7 +23,7 @@ You want to see whether the answer gave you a reason you hadn’t considered bef
 On a computer with Git and Python 3.9 or later, run the following commands.
 
 ```bash
-git clone https://github.com/inematds/conversa-sem-armadilha.git
+git clone https://github.com/linnoff88-dev/arckhe-conversa-sem-armadilha.git
 cd conversa-sem-armadilha
 python3 -B -m unittest -v
 python3 -B conferir.py exemplos/turnos.txt
